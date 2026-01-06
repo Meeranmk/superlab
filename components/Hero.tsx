@@ -6,9 +6,9 @@ const Hero: React.FC = () => {
   return (
     <section className="relative min-h-[500px] flex items-center bg-[#2E7D9A] text-white overflow-hidden">
       <div className="absolute inset-0 z-0">
-        <img 
-          src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" 
-          alt="Caring child with aging parent" 
+        <img
+          src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80"
+          alt="Caring child with aging parent"
           className="w-full h-full object-cover opacity-20"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#2E7D9A] via-[#2E7D9A]/80 to-transparent"></div>
@@ -23,12 +23,14 @@ const Hero: React.FC = () => {
             Because their health matters, always. Get a comprehensive preventive check-up at the comfort of your home.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <button 
-              onClick={() => document.getElementById('booking-section')?.scrollIntoView({ behavior: 'smooth' })}
-              className="bg-[#FF9800] hover:bg-[#e68a00] text-white px-8 py-4 rounded-xl text-lg font-bold shadow-lg transition-all transform hover:scale-105"
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdGqFL2OzM5bYEqtFsOQwnP5oySmmrne77JFEcYyl_Hr1c3hA/viewform?usp=header"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#FF9800] hover:bg-[#e68a00] text-white px-8 py-4 rounded-xl text-lg font-bold shadow-lg transition-all transform hover:scale-105 inline-block text-center"
             >
               Book Parents' Health Check
-            </button>
+            </a>
             <div className="flex items-center gap-3 px-4 py-2 bg-white/10 backdrop-blur-md rounded-lg border border-white/20">
               <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
               <span className="text-sm font-medium">Free Home Collection Available Today</span>

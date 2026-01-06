@@ -30,12 +30,14 @@ const Navigation: React.FC = () => {
           </span>
           Call Support
         </a>
-        <button
-          onClick={() => document.getElementById('booking-section')?.scrollIntoView({ behavior: 'smooth' })}
-          className="bg-[#FF9800] hover:bg-[#e68a00] text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-md transition-all active:scale-95"
+        <a
+          href="https://docs.google.com/forms/d/e/1FAIpQLSdGqFL2OzM5bYEqtFsOQwnP5oySmmrne77JFEcYyl_Hr1c3hA/viewform?usp=header"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-[#FF9800] hover:bg-[#e68a00] text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-md transition-all active:scale-95 inline-block"
         >
           Book Now
-        </button>
+        </a>
       </div>
     </header>
   );
