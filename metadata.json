@@ -1,0 +1,7 @@
+{
+  "name": "Super Lab - Parents' Health Check",
+  "description": "A conversion-focused preventive health check website for busy professionals to care for their aging parents' health in Chennai.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
